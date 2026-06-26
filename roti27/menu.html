@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Roti'27 - Toko Roti Artisan</title>
+  <meta name="description" content="Lihat menu lengkap Roti'27 - Roti manis, roti tawar, pastry, dan minuman segar setiap hari.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Roti<span>'27</span></a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">Beranda</a></li>
+        <li><a href="menu.html" class="active" data-i18n="nav_menu">Menu</a></li>
+        <li><a href="about.html" data-i18n="nav_about">Tentang</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="lang-toggle">
+          <button data-lang="id" class="active">ID</button>
+          <button data-lang="en">EN</button>
+        </div>
+
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav">
+    <a href="index.html" data-i18n="nav_home">Beranda</a>
+    <a href="menu.html" data-i18n="nav_menu">Menu</a>
+    <a href="about.html" data-i18n="nav_about">Tentang</a>
+    <a href="contact.html" data-i18n="nav_contact">Kontak</a>
+  </div>
+
+  <!-- Menu Hero -->
+  <section class="menu-hero">
+    <div class="container">
+      <div class="text-center">
+        <p class="section-subtitle" data-i18n="menu_subtitle">PILIHAN RASA</p>
+        <h1 class="section-title" data-i18n="menu_title">Menu Kami</h1>
+        <p style="max-width: 600px; margin: 0 auto; color: #666;">
+          Temukan berbagai pilihan roti artisan, pastry, dan minuman segar yang dibuat dengan cinta setiap hari.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section" style="padding-top: 40px;">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all" data-i18n="menu_all">Semua</button>
+        <button class="filter-tab" data-filter="sweet" data-i18n="menu_sweet">Roti Manis</button>
+        <button class="filter-tab" data-filter="bread" data-i18n="menu_bread">Roti Tawar</button>
+        <button class="filter-tab" data-filter="pastry" data-i18n="menu_pastry">Pastry</button>
+        <button class="filter-tab" data-filter="drink" data-i18n="menu_drink">Minuman</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="menu-grid" id="menu-products">
+        <!-- Products will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">Roti<span>'27</span></div>
+          <p data-i18n="footer_desc">Toko roti artisan yang berkomitmen menghadirkan rasa terbaik dengan bahan berkualitas untuk setiap momen spesial Anda.</p>
+          <div class="footer-social">
+            <a id="social-ig" href="#" target="_blank" rel="noopener" title="Instagram">📷</a>
+            <a id="social-tiktok" href="#" target="_blank" rel="noopener" title="TikTok">🎵</a>
+            <a id="social-wa" href="#" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_quick">Menu Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">Beranda</a></li>
+            <li><a href="menu.html" data-i18n="nav_menu">Menu</a></li>
+            <li><a href="about.html" data-i18n="nav_about">Tentang</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_contact">Kontak</h4>
+          <ul class="footer-links">
+            <li id="footer-address"></li>
+            <li id="footer-city"></li>
+            <li id="footer-phone"></li>
+            <li id="footer-email"></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 data-i18n="footer_hours">Jam Buka</h4>
+          <ul class="footer-links">
+            <li id="footer-hours"></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer_copyright">© 2027 Roti'27. Hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Button -->
+  <button class="cart-btn" aria-label="Keranjang">
+    🧺
+    <span class="cart-badge" style="display: none;">0</span>
+  </button>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-header">
+      <h3 data-i18n="cart_title">Keranjang</h3>
+      <button class="cart-close" aria-label="Tutup">✕</button>
+    </div>
+    <div class="cart-items">
+      <!-- Cart items will be rendered here -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span class="cart-subtotal-label" data-i18n="cart_subtotal">Subtotal</span>
+        <span class="cart-subtotal-value">Rp 0</span>
+      </div>
+      <p class="cart-note" data-i18n="cart_note">Pesanan akan dikonfirmasi via WhatsApp</p>
+      <button class="btn-wa" style="display: none;">
+        💬 <span data-i18n="cart_order_wa">Pesan via WhatsApp</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      i18n.init();
+      menuManager.init();
+      initFooter();
+    });
+
+    function initFooter() {
+      document.getElementById('social-ig').href = `https://instagram.com/${CONFIG.social.instagram}`;
+      document.getElementById('social-tiktok').href = `https://tiktok.com/@${CONFIG.social.tiktok}`;
+      document.getElementById('social-wa').href = getWaLink();
+      document.getElementById('footer-address').textContent = CONFIG.store.address;
+      document.getElementById('footer-city').textContent = CONFIG.store.city;
+      document.getElementById('footer-phone').textContent = CONFIG.whatsapp.number.replace(/(\d{2})(\d{4})(\d{4})(\d{4})/, '+$1 $2-$3-$4');
+      document.getElementById('footer-email').textContent = CONFIG.store.email;
+      document.getElementById('footer-hours').textContent = getFormattedHours();
+    }
+
+    // Reload menu on language change
+    document.addEventListener('roti27-lang-change', () => {
+      menuManager.renderProducts();
+      menuManager.initScrollAnimations();
+    });
+  </script>
+</body>
+</html>
